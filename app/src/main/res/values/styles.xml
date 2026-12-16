@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Tema" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/clay</item>
+        <item name="android:windowBackground">@color/tela_fundo</item>
+        <item name="android:statusBarColor">@color/tela_fundo</item>
+        <item name="android:navigationBarColor">@color/tela_fundo</item>
+        <item name="android:windowLightStatusBar">@bool/claro</item>
+    </style>
+    <color name="tela_fundo">#FAF9F5</color>
+    <color name="tela_titulo">#141413</color>
+    <color name="tela_texto">#5E5D59</color>
+    <bool name="claro">true</bool>
+</resources>

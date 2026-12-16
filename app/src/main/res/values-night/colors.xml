@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lida_fundo">#30302E</color>
+    <color name="lida_titulo">#E8E6DC</color>
+    <color name="lida_texto">#B0AEA5</color>
+    <color name="lida_borda">#1FFAF9F5</color>
+</resources>

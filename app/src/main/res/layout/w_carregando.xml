@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fundo_lida"
+    android:clipToOutline="true"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingTop="5dp"
+    android:paddingBottom="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="34dp" android:gravity="center_vertical" android:orientation="horizontal" android:paddingEnd="8dp">
+        <ImageView android:id="@+id/icone" android:layout_width="15dp" android:layout_height="15dp" android:importantForAccessibility="no" android:src="@drawable/ic_lua" android:tint="@color/lida_texto" />
+        <TextView android:id="@+id/rotulo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:layout_weight="1" android:ellipsize="end" android:maxLines="1" android:text="Notícias" android:textColor="@color/lida_texto" android:textSize="12sp" />
+        <ImageView android:id="@+id/circulo" android:visibility="gone" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/fundo_toque" android:contentDescription="@string/desmarcar" android:padding="7dp" android:src="@drawable/ic_circulo_check" android:tint="@color/lida_texto" />
+    </LinearLayout>
+    <TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginEnd="16dp" android:layout_weight="1" android:autoSizeMaxTextSize="17sp" android:autoSizeMinTextSize="11dp" android:autoSizeStepGranularity="1sp" android:autoSizeTextType="uniform" android:fontFamily="serif" android:gravity="bottom|start" android:includeFontPadding="false" android:maxLines="2" android:text="Notícias do dia" android:textColor="@color/lida_titulo" />
+    <TextView android:id="@+id/rodape" android:layout_width="match_parent" android:layout_height="18dp" android:autoSizeMaxTextSize="12sp" android:autoSizeMinTextSize="9dp" android:autoSizeStepGranularity="0.5dp" android:autoSizeTextType="uniform" android:gravity="center_vertical" android:includeFontPadding="false" android:layout_marginTop="3dp" android:layout_marginEnd="16dp" android:ellipsize="end" android:maxLines="1" android:text="Carregando" android:textColor="@color/lida_texto" android:textSize="12sp" />
+</LinearLayout>

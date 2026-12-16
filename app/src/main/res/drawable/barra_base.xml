@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="360dp" android:height="4dp" android:viewportWidth="360" android:viewportHeight="4">
+    <path android:fillColor="@color/cria_trilho" android:pathData="M2 0H358A2 2 0 0 1 358 4H2A2 2 0 0 1 2 0Z" />
+    <group android:name="movel" android:translateX="0">
+        <path android:fillColor="@color/clay" android:pathData="M2 0H138A2 2 0 0 1 138 4H2A2 2 0 0 1 2 0Z" />
+    </group>
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tela_fundo">#1A1918</color>
+    <color name="tela_titulo">#FAF9F5</color>
+    <color name="tela_texto">#B0AEA5</color>
+    <bool name="claro">false</bool>
+</resources>

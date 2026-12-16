@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fitsSystemWindows="true">
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="center_vertical" android:orientation="vertical" android:padding="28dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="serif" android:text="Widget Notícias" android:textColor="@color/tela_titulo" android:textSize="32sp" />
+    <TextView android:id="@+id/situacao" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginBottom="28dp" android:lineSpacingMultiplier="1.25" android:textColor="@color/tela_texto" android:textSize="16sp" />
+    <Button android:id="@+id/adicionar" android:layout_width="match_parent" android:layout_height="56dp" android:backgroundTint="@color/clay" android:stateListAnimator="@null" android:text="Adicionar à tela inicial" android:textAllCaps="false" android:textColor="@color/slate" android:textSize="16sp" />
+    <Button android:id="@+id/abrir" style="@android:style/Widget.Material.Button.Borderless" android:layout_width="match_parent" android:layout_height="56dp" android:text="Abrir Notícias" android:textAllCaps="false" android:textColor="@color/tela_titulo" android:textSize="16sp" />
+    <Button android:id="@+id/atualizar" style="@android:style/Widget.Material.Button.Borderless" android:layout_width="match_parent" android:layout_height="56dp" android:text="Atualizar agora" android:textAllCaps="false" android:textColor="@color/tela_titulo" android:textSize="16sp" />
+</LinearLayout>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">Notícias</string>
+    <string name="descricao">Mostra se há uma edição nova e abre o artefato Notícias.</string>
+    <string name="marcar">Marcar como lida</string>
+    <string name="desmarcar">Marcar como não lida</string>
+</resources>

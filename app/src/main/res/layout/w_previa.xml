@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fundo_novo"
+    android:clipToOutline="true"
+    android:orientation="vertical"
+    android:paddingStart="18dp"
+    android:paddingTop="7dp"
+    android:paddingBottom="18dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="40dp" android:gravity="center_vertical" android:orientation="horizontal" android:paddingEnd="9dp">
+        <ImageView android:id="@+id/icone" android:layout_width="18dp" android:layout_height="18dp" android:importantForAccessibility="no" android:src="@drawable/ic_lua" android:tint="@color/slate" />
+        <TextView android:id="@+id/rotulo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:layout_weight="1" android:ellipsize="end" android:maxLines="1" android:text="qua, 16/12" android:textColor="@color/slate" android:textSize="13sp" />
+        <ImageView android:id="@+id/circulo" android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/fundo_toque" android:contentDescription="@string/marcar" android:padding="10dp" android:src="@drawable/ic_circulo" android:tint="@color/slate" />
+    </LinearLayout>
+    <TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginEnd="18dp" android:layout_weight="1" android:autoSizeMaxTextSize="26sp" android:autoSizeMinTextSize="15dp" android:autoSizeStepGranularity="1sp" android:autoSizeTextType="uniform" android:fontFamily="serif" android:gravity="bottom|start" android:includeFontPadding="false" android:maxLines="3" android:text="Notícias da noite" android:textColor="@color/slate" />
+    <TextView android:id="@+id/rodape" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:layout_marginEnd="18dp" android:ellipsize="end" android:maxLines="2" android:text="14 matérias novas" android:textColor="@color/slate" android:textSize="13sp" />
+</LinearLayout>
