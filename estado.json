@@ -1,10 +1,15 @@
 {
-  "criando": null,
+  "criando": {
+    "edicao": "2026-12-23-manha",
+    "turno": "manhã",
+    "data": "2026-12-23",
+    "inicio": "2026-12-23T10:42:50Z"
+  },
   "ultima": {
     "edicao": "2026-12-22-noite",
     "turno": "noite",
     "data": "2026-12-22",
     "materias": 14
   },
-  "atualizado": "2026-12-22T21:45:35Z"
+  "atualizado": "2026-12-23T10:42:50Z"
 }
